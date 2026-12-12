@@ -1,0 +1,59 @@
+# Compiled Java / Maven / Surefire artifacts
+**/target/
+**/bin/
+*.class
+*.jar
+*.war
+*.ear
+*.dump
+*.dumpstream
+hs_err_pid*
+replay_pid*
+dependency-reduced-pom.xml
+
+# Selenium & TestNG runtime outputs
+selenium-framework/test-output/
+test-output/
+selenium-framework/screenshots/
+selenium-framework/logs/
+reports/extent-reports/
+
+# Cypress & Node.js runtime artifacts
+**/node_modules/
+cypress-framework/cypress/screenshots/
+cypress-framework/cypress/videos/
+cypress-framework/cypress/downloads/
+.cypress-cache/
+.npm/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Apache JMeter outputs
+jmeter/results/
+jmeter/reports/
+jmeter.log
+*.jtl
+
+# Environment & credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary / OS / IDE files
+**/.DS_Store
+._*
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.swp
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/

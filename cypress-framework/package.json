@@ -1,0 +1,14 @@
+{
+  "name": "academybugs-cypress-framework",
+  "version": "1.0.0",
+  "description": "STQA Case Study 47 - Cypress E2E Test Automation for AcademyBugs",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "node scripts/run-cypress.js --browser chrome",
+    "cy:run:electron": "node scripts/run-cypress.js",
+    "test": "node scripts/run-cypress.js --browser chrome"
+  },
+  "devDependencies": {
+    "cypress": "^16.5.1"
+  }
+}
